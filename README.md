@@ -19,6 +19,12 @@ An intelligent daily scheduling project designed to organize tasks and improve p
 
 [View the repository](https://github.com/VIP-EM/almorshd)
 
+### AionUi
+
+An open-source cowork application for working with CLI-based AI assistants.
+
+[View the repository](https://github.com/VIP-EM/AionUi)
+
 ## Tools and technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
