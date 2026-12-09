@@ -35,6 +35,12 @@ An open-source cowork application for working with CLI-based AI assistants. This
 
 [View repository](https://github.com/VIP-EM/AionUi)
 
+### NextGen Telegram Bot
+
+A Python Telegram bot project with AI-provider integration, scheduling, file processing, tests, and a web dashboard.
+
+[View repository](https://github.com/VIP-EM/nextgen-telegram-bot)
+
 ### AI image authenticity detection
 
 An academic graduation-project direction focused on detecting image deepfakes and forgery with artificial intelligence. The implementation is kept private while it is being developed and reviewed.
