@@ -23,12 +23,6 @@ I use GitHub to document projects, experiments, and skills in cybersecurity, Pyt
 
 ## Featured projects
 
-### Almorshd
-
-An intelligent daily scheduling project designed to organize tasks and improve productivity. The repository is being prepared for continued development with smarter scheduling, priorities, reminders, and automation.
-
-[View repository](https://github.com/VIP-EM/almorshd)
-
 ### AionUi
 
 An open-source cowork application for working with CLI-based AI assistants. This repository is a fork used for exploration and learning, not an original project created by me.
